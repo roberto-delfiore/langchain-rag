@@ -18,7 +18,6 @@ Required environment variables:
 - `GOOGLE_API_KEY` - For Google Gemini API access and embeddings
 - `LANGSMITH_API_KEY` - For LangSmith tracing (optional but configured)
 - `LANGSMITH_PROJECT` - LangSmith project name
-- `SERPAPI_API_KEY` - For SerpAPI (used by other scripts in the project)
 
 The main script `rag_system.py` will raise an exception if `GOOGLE_API_KEY` is not set.
 
